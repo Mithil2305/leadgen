@@ -1,0 +1,25 @@
+# LeadGen Pro — Python Dependencies
+# Core
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.0.0
+httpx>=0.27.0
+
+# Phone validation
+phonenumbers>=8.13.0
+
+# ── Optional scraping libraries ──────────────────────────────────────────────
+# Install the ones you need — the system degrades gracefully without them.
+
+# Google Maps
+# gomaps-py>=1.0.0          # pip install gomaps-py
+# google-maps-scraper       # pip install google-maps-scraper
+# gmaps-review-scraper      # pip install gmaps-review-scraper
+
+# LinkedIn
+# linkedin-api>=2.1.0       # pip install linkedin-api  (needs LI credentials in .env)
+# linkedin-scraper          # pip install linkedin-scraper
+# jobspy>=1.1.0             # pip install python-jobspy
+
+# Dev / testing
+python-dotenv>=1.0.0
